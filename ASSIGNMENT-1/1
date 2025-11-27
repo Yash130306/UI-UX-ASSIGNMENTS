@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yash Malhotra - Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            background: #333;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        img {
+            border-radius: 50%;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        ol {
+            padding-left: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Yash Malhotra</h1>
+    <h3>Engineering Student | Aspiring Entrepreneur | Tech Enthusiast</h3>
+</header>
+
+<nav>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        Hi! I'm <b>Yash Malhotra</b>, a <i>second-year engineering student</i> passionate about 
+        <u>entrepreneurship</u>, <em>innovation</em>, and <mark>technology</mark>.  
+        I am currently building my startup Campus Connect while exploring new opportunities in 
+        product design and marketing.
+    </p>
+
+    <img src="profile.jpg" width="150" height="150" alt="Profile Photo" title="Yash Malhotra">
+</section>
+
+<!-- Education Section -->
+<section id="education">
+    <h2>Education</h2>
+
+    <table>
+        <tr>
+            <th>Degree</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Grade</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">B.Tech - Computer Engineering</td>
+            <td rowspan="2">Thapar Institute of Engineering & Technology</td>
+            <td>2023 - Present</td>
+            <td>7 CGPA</td>
+        </tr>
+        <tr>
+            <td colspan="2">Specialization in AI & ML</td>
+        </tr>
+
+        <tr>
+            <td>High School</td>
+            <td>Salwan Public School</td>
+            <td>2021 - 2023</td>
+            <td>92%</td>
+        </tr>
+    </table>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python Programming</li>
+        <li>UI/UX Design</li>
+        <li>Entrepreneurship & Marketing</li>
+    </ul>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <ol>
+        <li>
+            <strong>Campus Connect</strong> – A networking platform for college students.
+            <a href="https://www.linkedin.com/in/yashmalhotra" target="_blank">View Project</a>
+        </li>
+
+        <li>
+            <strong>Portfolio Website</strong> – A personal portfolio showcasing my skills.
+            <a href="https://github.com/" target="_blank">View Code</a>
+        </li>
+    </ol>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Email: <a href="mailto:yashmalhotra@email.com">
+        yashmalhotra@email.com
+    </a></p>
+
+    <p>
+        <a href="https://www.linkedin.com/in/yashmalhotra" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/" target="_blank">GitHub</a>
+    </p>
+</section>
+
+<footer>
+    Made by Yash Malhotra
+</footer>
+
+</body>
+</html>
